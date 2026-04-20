@@ -1,0 +1,38 @@
+body{
+    background-color: yellow;
+}
+.padre{
+    background-color: red;
+    padding: 10px;
+}
+.titulo, .contenido, .pie{
+    background-color: yellow;
+    margin: 5px;
+    padding: 5px;
+}
+.foto{
+    background-color: aqua;
+    width: 45%;
+    height: 60%;
+}
+.texto{
+    background-color: green;
+    width: 45%;
+    height: 60%;
+    padding: 5px;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.texto{
+    background-color: green;
+    width: 100%;
+    height: 100%;
+}
+.contenido{
+    display: flex;
+}
+.titulo, .pie{
+    text-align: center;
+}
